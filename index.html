@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="shortcut icon" href="./img/color.png" type="image/x-icon">
+    <title>Color RGB</title>
+</head>
+<body>
+    <h1>Color RGB</h1>
+    <div class="container">
+        <div class="contenedor-interno">
+            <div class="color">
+                <label for="rojo">Rojo (R)</label>
+                <input type="range" min="0" max="255" value="106" id="rojo" step="1">
+                <p id="texto-Rojo"></p>
+            </div>
+            <div class="color">
+                <label for="verde">Verde (G)</label>
+                <input type="range" min="0" max="255" value="208" id="verde" step="1">
+                <p id="texto-Verde"></p>
+            </div>
+            <div class="color">
+                <label for="Azul">Azul (B)</label>
+                <input type="range" min="0" max="255" value="231" id="azul" step="1">
+                <p id="texto-Azul"></p>
+            </div>
+        </div>
+    </div>    
+
+    <script src="./script.js"></script>
+
+</body>
+</html>
